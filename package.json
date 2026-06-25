@@ -1,0 +1,45 @@
+{
+  "name": "clsx-extra",
+  "version": "0.1.0",
+  "description": "Enhanced clsx with conditional variant resolution — strings, arrays, objects, and variant-based class composition",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean",
+    "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "clsx",
+    "classname",
+    "classnames",
+    "variant",
+    "css",
+    "tailwind",
+    "typescript",
+    "react"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.3.0",
+    "vitest": "^1.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DakshSinghDhami/clsx-extra.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DakshSinghDhami/clsx-extra/issues"
+  },
+  "homepage": "https://github.com/DakshSinghDhami/clsx-extra#readme",
+  "author": "Daksh Singh Dhami"
+}
